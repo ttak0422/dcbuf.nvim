@@ -1,0 +1,6 @@
+vim.api.nvim_create_user_command("DcBuf", function()
+  require("dcbuf").toggle()
+end, { desc = "Toggle Discord in this window" })
+vim.api.nvim_create_user_command("DcBufLogout", function()
+  require("dcbuf").logout()
+end, { desc = "Forget the saved Discord login" })
